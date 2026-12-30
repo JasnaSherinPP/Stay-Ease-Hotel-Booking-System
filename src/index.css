@@ -1,0 +1,68 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family: Arial,sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+}
+
+/* styling admin dashboard table */
+.recent-bookings {
+  margin-top: 40px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.recent-bookings h2 {
+  color: #244b45;
+  margin-bottom: 20px;
+}
+
+.recent-bookings table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-bookings th,
+.recent-bookings td {
+  border: 1px solid #d5e4d8;
+  padding: 14px;
+  text-align: left;
+}
+
+.recent-bookings th {
+  background-color: #e5f2e8;
+  color: #244b45;
+}
+
+.recent-bookings td {
+  color: #555555;
+}
+
+.recent-bookings tr:hover {
+  background-color: #f5faf6;
+}
+
+/* media query for dashboard - screen friendly */
+@media (max-width: 600px) {
+  .admin-dashboard {
+    padding: 15px;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .recent-bookings {
+    overflow-x: auto;
+  }
+
+  .recent-bookings table {
+    min-width: 650px;
+  }
+}
